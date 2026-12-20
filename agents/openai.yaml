@@ -1,0 +1,4 @@
+interface:
+  display_name: "Framework Figure"
+  short_description: "绘制结构清楚、文字锐利、数据流可追溯的可编辑科研框架图"
+  default_prompt: "用 $frameworkfigure-skill 将我的方法画成可编辑的矢量框架图，核对主流程、分支和每个箭头的含义。"

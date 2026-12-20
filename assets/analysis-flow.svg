@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="456" viewBox="0 0 800 456" role="img" aria-labelledby="title desc">
+  <title id="title">Timing and area analysis</title>
+  <desc id="desc">A linked netlist feeds both analyses. SDC constraints feed timing analysis only. Both metrics enter one design report.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0 0L10 5L0 10Z" fill="#172331"/>
+    </marker>
+  </defs>
+  <rect width="800" height="456" fill="white"/>
+  <g stroke="#172331" stroke-width="2" fill="#edf2fa" stroke-dasharray="8 6">
+    <rect x="26" y="128" width="350" height="206" rx="12"/>
+    <rect x="424" y="128" width="350" height="206" rx="12"/>
+  </g>
+  <g fill="none" stroke="#172331" stroke-width="2" marker-end="url(#arrow)">
+    <path d="M400 68V98H201V187"/>
+    <path d="M400 98H599V187"/>
+    <path d="M96 76V187"/>
+    <path d="M201 235V263"/>
+    <path d="M599 235V263"/>
+    <path d="M201 311V406H276"/>
+    <path d="M599 311V406H524"/>
+  </g>
+  <circle cx="400" cy="98" r="4" fill="#172331"/>
+  <g font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="bold" text-anchor="middle" fill="#172331">
+    <g id="constraints">
+      <path d="M26 28V66A70 10 0 0 0 166 66V28Z" stroke="#172331" stroke-width="2" fill="#daeef3"/>
+      <ellipse cx="96" cy="28" rx="70" ry="10" stroke="#172331" stroke-width="2" fill="#daeef3"/>
+      <text x="96" y="61">SDC</text>
+    </g>
+    <g id="design">
+      <path d="M292 20H524L508 68H276Z" stroke="#172331" stroke-width="2" fill="#daeef3"/>
+      <text x="400" y="51">Linked netlist</text>
+    </g>
+    <g id="timing">
+      <text x="282" y="161" fill="#244779" font-size="22">Timing</text>
+      <rect x="51" y="187" width="300" height="48" stroke="#172331" stroke-width="2" fill="white"/>
+      <text x="201" y="218">Compute path slack</text>
+      <path d="M67 263H351L335 311H51Z" stroke="#172331" stroke-width="2" fill="#daeef3"/>
+      <text x="201" y="294">Worst slack (ns)</text>
+    </g>
+    <g id="area">
+      <text x="680" y="161" fill="#244779" font-size="22">Area</text>
+      <rect x="449" y="187" width="300" height="48" stroke="#172331" stroke-width="2" fill="white"/>
+      <text x="599" y="218">Sum cell areas</text>
+      <path d="M465 263H749L733 311H449Z" stroke="#172331" stroke-width="2" fill="#daeef3"/>
+      <text x="599" y="294">Total cell area (µm²)</text>
+    </g>
+    <g id="report">
+      <path d="M284 382H532L516 430H268Z" stroke="#172331" stroke-width="2" fill="#daeef3"/>
+      <text x="400" y="413">Design report</text>
+    </g>
+  </g>
+</svg>
